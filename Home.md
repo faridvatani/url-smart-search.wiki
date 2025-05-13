@@ -187,7 +187,7 @@ model Recipe {
 ## 🔄 API Route: `/api/autocomplete`
 Handles GET requests like:
 ```bash
-/api/autocomplete?query=chick
+/api/autocomplete?q=chick
 ```
 Uses `$search: autocomplete` stage to return recipe title suggestions based on partial input.
 
