@@ -1,3 +1,4 @@
+# Project Wiki — Smart URL‐Based Search
 This document provides a deep-dive into the technical architecture and rationale behind the Smart Search implementation using **Next.js**, **MongoDB Atlas**, **OpenAI embeddings**, and modern search UX patterns.
 
 ## 📐 Architecture Overview
